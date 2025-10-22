@@ -1,0 +1,407 @@
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.csproj.AssemblyReference.cache
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS._.resources
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.AddCustomer.resources
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.AddProducts.resources
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.addSup.resources
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Addsuppliers.resources
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Billing.resources
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Login.resources
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Mainmenu.resources
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.MBox.resources
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.MBox1.resources
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Properties.Resources.resources
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Properties.SuppliersAdd.resources
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.showValue.resources
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.TrackerNew.resources
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.ViewBill.resources
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.ViewCustomers.resources
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.ViewProducts.resources
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Viewsuppliers.resources
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.csproj.GenerateResource.cache
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.AssemblyInfoInputs.cache
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.AssemblyInfo.cs
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.csproj.CoreCompileInputs.cache
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.sourcelink.json
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\GPOS.exe
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\GPOS.dll.config
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\GPOS.deps.json
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\GPOS.runtimeconfig.json
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\GPOS.dll
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\GPOS.pdb
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\BouncyCastle.Cryptography.dll
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\Google.Protobuf.dll
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\itextsharp.dll
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\K4os.Compression.LZ4.dll
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\K4os.Compression.LZ4.Streams.dll
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\K4os.Hash.xxHash.dll
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\MySql.Data.dll
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\System.Data.SqlClient.dll
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\System.IO.Pipelines.dll
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\ZstdSharp.dll
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\runtimes\win-x64\native\comerr64.dll
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\runtimes\win-x64\native\gssapi64.dll
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\runtimes\win-x64\native\krb5_64.dll
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\runtimes\win-x64\native\krbcc64.dll
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\runtimes\win-arm64\native\sni.dll
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\runtimes\win-x64\native\sni.dll
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\runtimes\win-x86\native\sni.dll
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.csproj.Up2Date
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.dll
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\refint\GPOS.dll
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.pdb
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.genruntimeconfig.cache
+C:\Users\Elva\Source\Repos\GrockTech\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\ref\GPOS.dll
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\GPOS.exe
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\GPOS.dll.config
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\GPOS.deps.json
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\GPOS.runtimeconfig.json
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\GPOS.dll
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\GPOS.pdb
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\BouncyCastle.Cryptography.dll
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\Google.Protobuf.dll
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\itextsharp.dll
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\K4os.Compression.LZ4.dll
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\K4os.Compression.LZ4.Streams.dll
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\K4os.Hash.xxHash.dll
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\MySql.Data.dll
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\System.Data.SqlClient.dll
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\System.IO.Pipelines.dll
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\ZstdSharp.dll
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\runtimes\win-x64\native\comerr64.dll
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\runtimes\win-x64\native\gssapi64.dll
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\runtimes\win-x64\native\krb5_64.dll
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\runtimes\win-x64\native\krbcc64.dll
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\runtimes\win-arm64\native\sni.dll
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\runtimes\win-x64\native\sni.dll
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\runtimes\win-x86\native\sni.dll
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.csproj.AssemblyReference.cache
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS._.resources
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.AddCustomer.resources
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.AddProducts.resources
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.addSup.resources
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Addsuppliers.resources
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Billing.resources
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Login.resources
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Mainmenu.resources
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.MBox.resources
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.MBox1.resources
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Properties.Resources.resources
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Properties.SuppliersAdd.resources
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.showValue.resources
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.TrackerNew.resources
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.ViewBill.resources
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.ViewCustomers.resources
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.ViewProducts.resources
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Viewsuppliers.resources
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.csproj.GenerateResource.cache
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.AssemblyInfoInputs.cache
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.AssemblyInfo.cs
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.csproj.CoreCompileInputs.cache
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.sourcelink.json
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.csproj.Up2Date
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.dll
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\refint\GPOS.dll
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.pdb
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.genruntimeconfig.cache
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\ref\GPOS.dll
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Expiring.resources
+C:\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.lowstock.resources
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\GPOS.exe
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\GPOS.dll.config
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\GPOS.deps.json
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\GPOS.runtimeconfig.json
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\GPOS.dll
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\GPOS.pdb
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\BouncyCastle.Cryptography.dll
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\Google.Protobuf.dll
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\itextsharp.dll
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\K4os.Compression.LZ4.dll
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\K4os.Compression.LZ4.Streams.dll
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\K4os.Hash.xxHash.dll
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\MySql.Data.dll
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\System.Data.SqlClient.dll
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\System.IO.Pipelines.dll
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\ZstdSharp.dll
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\runtimes\win-x64\native\comerr64.dll
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\runtimes\win-x64\native\gssapi64.dll
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\runtimes\win-x64\native\k5sprt64.dll
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\runtimes\win-x64\native\krb5_64.dll
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\runtimes\win-x64\native\krbcc64.dll
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\runtimes\win-arm64\native\sni.dll
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\runtimes\win-x64\native\sni.dll
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\runtimes\win-x86\native\sni.dll
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\bin\Debug\net8.0-windows7.0\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.csproj.AssemblyReference.cache
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS._.resources
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.AddCustomer.resources
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.AddProducts.resources
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.addSup.resources
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Addsuppliers.resources
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Billing.resources
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Expiring.resources
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Login.resources
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.lowstock.resources
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Mainmenu.resources
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.MBox.resources
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.MBox1.resources
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Properties.Resources.resources
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Properties.SuppliersAdd.resources
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.showValue.resources
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.TrackerNew.resources
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.ViewBill.resources
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.ViewCustomers.resources
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.ViewProducts.resources
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Viewsuppliers.resources
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.csproj.GenerateResource.cache
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.AssemblyInfoInputs.cache
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.AssemblyInfo.cs
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.csproj.CoreCompileInputs.cache
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.sourcelink.json
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.csproj.Up2Date
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.dll
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\refint\GPOS.dll
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.pdb
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\GPOS.genruntimeconfig.cache
+C:\Windows.old\Users\Elva\source\repos\CopperPOS\GPOS-CSharp\GPOS\obj\Debug\net8.0-windows7.0\ref\GPOS.dll
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\bin\Debug\net8.0-windows7.0\GPOS.exe
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\bin\Debug\net8.0-windows7.0\GPOS.dll.config
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\bin\Debug\net8.0-windows7.0\GPOS.deps.json
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\bin\Debug\net8.0-windows7.0\GPOS.runtimeconfig.json
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\bin\Debug\net8.0-windows7.0\GPOS.dll
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\bin\Debug\net8.0-windows7.0\GPOS.pdb
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\bin\Debug\net8.0-windows7.0\BouncyCastle.Cryptography.dll
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\bin\Debug\net8.0-windows7.0\Google.Protobuf.dll
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\bin\Debug\net8.0-windows7.0\itextsharp.dll
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\bin\Debug\net8.0-windows7.0\K4os.Compression.LZ4.dll
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\bin\Debug\net8.0-windows7.0\K4os.Compression.LZ4.Streams.dll
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\bin\Debug\net8.0-windows7.0\K4os.Hash.xxHash.dll
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\bin\Debug\net8.0-windows7.0\MySql.Data.dll
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\bin\Debug\net8.0-windows7.0\System.Data.SqlClient.dll
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\bin\Debug\net8.0-windows7.0\System.IO.Pipelines.dll
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\bin\Debug\net8.0-windows7.0\ZstdSharp.dll
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\bin\Debug\net8.0-windows7.0\runtimes\win-x64\native\comerr64.dll
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\bin\Debug\net8.0-windows7.0\runtimes\win-x64\native\gssapi64.dll
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\bin\Debug\net8.0-windows7.0\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\bin\Debug\net8.0-windows7.0\runtimes\win-x64\native\krb5_64.dll
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\bin\Debug\net8.0-windows7.0\runtimes\win-x64\native\krbcc64.dll
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\bin\Debug\net8.0-windows7.0\runtimes\win-arm64\native\sni.dll
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\bin\Debug\net8.0-windows7.0\runtimes\win-x64\native\sni.dll
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\bin\Debug\net8.0-windows7.0\runtimes\win-x86\native\sni.dll
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\bin\Debug\net8.0-windows7.0\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\bin\Debug\net8.0-windows7.0\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\obj\Debug\net8.0-windows7.0\GPOS.csproj.AssemblyReference.cache
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\obj\Debug\net8.0-windows7.0\GPOS._.resources
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\obj\Debug\net8.0-windows7.0\GPOS.AddCustomer.resources
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\obj\Debug\net8.0-windows7.0\GPOS.AddProducts.resources
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\obj\Debug\net8.0-windows7.0\GPOS.addSup.resources
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Addsuppliers.resources
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Billing.resources
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\obj\Debug\net8.0-windows7.0\GPOS.DailySales.resources
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Expiring.resources
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Form1.resources
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Login.resources
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\obj\Debug\net8.0-windows7.0\GPOS.lowstock.resources
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Mainmenu.resources
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\obj\Debug\net8.0-windows7.0\GPOS.MBox.resources
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\obj\Debug\net8.0-windows7.0\GPOS.MBox1.resources
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\obj\Debug\net8.0-windows7.0\GPOS.MonthlyBreakdown.resources
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Properties.Resources.resources
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Properties.SuppliersAdd.resources
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\obj\Debug\net8.0-windows7.0\GPOS.showValue.resources
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\obj\Debug\net8.0-windows7.0\GPOS.TrackerNew.resources
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\obj\Debug\net8.0-windows7.0\GPOS.ViewBill.resources
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\obj\Debug\net8.0-windows7.0\GPOS.ViewCustomers.resources
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\obj\Debug\net8.0-windows7.0\GPOS.ViewProducts.resources
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Viewsuppliers.resources
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\obj\Debug\net8.0-windows7.0\GPOS.csproj.GenerateResource.cache
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\obj\Debug\net8.0-windows7.0\GPOS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\obj\Debug\net8.0-windows7.0\GPOS.AssemblyInfoInputs.cache
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\obj\Debug\net8.0-windows7.0\GPOS.AssemblyInfo.cs
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\obj\Debug\net8.0-windows7.0\GPOS.csproj.CoreCompileInputs.cache
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\obj\Debug\net8.0-windows7.0\GPOS.csproj.Up2Date
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\obj\Debug\net8.0-windows7.0\GPOS.dll
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\obj\Debug\net8.0-windows7.0\refint\GPOS.dll
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\obj\Debug\net8.0-windows7.0\GPOS.pdb
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\obj\Debug\net8.0-windows7.0\GPOS.genruntimeconfig.cache
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\obj\Debug\net8.0-windows7.0\ref\GPOS.dll
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\bin\Debug\net8.0-windows7.0\ClosedXML.dll
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\bin\Debug\net8.0-windows7.0\ClosedXML.Report.dll
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\bin\Debug\net8.0-windows7.0\DocumentFormat.OpenXml.dll
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\bin\Debug\net8.0-windows7.0\ExcelNumberFormat.dll
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\bin\Debug\net8.0-windows7.0\Irony.dll
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\bin\Debug\net8.0-windows7.0\MoreLinq.dll
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\bin\Debug\net8.0-windows7.0\SixLabors.Fonts.dll
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\bin\Debug\net8.0-windows7.0\System.Linq.Dynamic.Core.dll
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\bin\Debug\net8.0-windows7.0\XLParser.dll
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\obj\Debug\net8.0-windows7.0\Interop.Microsoft.Office.Interop.Excel.dll
+C:\Users\Napster Gidiez\source\repos\GrockTech\POS_Pharmacy\GPOS\obj\Debug\net8.0-windows7.0\GPOS.csproj.ResolveComReference.cache
+E:\source\GrockTech\POS_papa\GPOS\obj\Debug\net8.0-windows7.0\GPOS.csproj.AssemblyReference.cache
+E:\source\GrockTech\POS_papa\GPOS\obj\Debug\net8.0-windows7.0\Interop.Microsoft.Office.Interop.Excel.dll
+E:\source\GrockTech\POS_papa\GPOS\obj\Debug\net8.0-windows7.0\GPOS.csproj.ResolveComReference.cache
+E:\source\GrockTech\POS_papa\GPOS\obj\Debug\net8.0-windows7.0\GPOS._.resources
+E:\source\GrockTech\POS_papa\GPOS\obj\Debug\net8.0-windows7.0\GPOS.AddCustomer.resources
+E:\source\GrockTech\POS_papa\GPOS\obj\Debug\net8.0-windows7.0\GPOS.AddProducts.resources
+E:\source\GrockTech\POS_papa\GPOS\obj\Debug\net8.0-windows7.0\GPOS.addSup.resources
+E:\source\GrockTech\POS_papa\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Addsuppliers.resources
+E:\source\GrockTech\POS_papa\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Billing.resources
+E:\source\GrockTech\POS_papa\GPOS\obj\Debug\net8.0-windows7.0\GPOS.DailySales.resources
+E:\source\GrockTech\POS_papa\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Expiring.resources
+E:\source\GrockTech\POS_papa\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Form1.resources
+E:\source\GrockTech\POS_papa\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Login.resources
+E:\source\GrockTech\POS_papa\GPOS\obj\Debug\net8.0-windows7.0\GPOS.lowstock.resources
+E:\source\GrockTech\POS_papa\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Mainmenu.resources
+E:\source\GrockTech\POS_papa\GPOS\obj\Debug\net8.0-windows7.0\GPOS.MBox.resources
+E:\source\GrockTech\POS_papa\GPOS\obj\Debug\net8.0-windows7.0\GPOS.MBox1.resources
+E:\source\GrockTech\POS_papa\GPOS\obj\Debug\net8.0-windows7.0\GPOS.MonthlyBreakdown.resources
+E:\source\GrockTech\POS_papa\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Properties.Resources.resources
+E:\source\GrockTech\POS_papa\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Properties.SuppliersAdd.resources
+E:\source\GrockTech\POS_papa\GPOS\obj\Debug\net8.0-windows7.0\GPOS.showValue.resources
+E:\source\GrockTech\POS_papa\GPOS\obj\Debug\net8.0-windows7.0\GPOS.TrackerNew.resources
+E:\source\GrockTech\POS_papa\GPOS\obj\Debug\net8.0-windows7.0\GPOS.ViewBill.resources
+E:\source\GrockTech\POS_papa\GPOS\obj\Debug\net8.0-windows7.0\GPOS.ViewCustomers.resources
+E:\source\GrockTech\POS_papa\GPOS\obj\Debug\net8.0-windows7.0\GPOS.ViewProducts.resources
+E:\source\GrockTech\POS_papa\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Viewsuppliers.resources
+E:\source\GrockTech\POS_papa\GPOS\obj\Debug\net8.0-windows7.0\GPOS.csproj.GenerateResource.cache
+E:\source\GrockTech\POS_papa\GPOS\obj\Debug\net8.0-windows7.0\GPOS.GeneratedMSBuildEditorConfig.editorconfig
+E:\source\GrockTech\POS_papa\GPOS\obj\Debug\net8.0-windows7.0\GPOS.AssemblyInfoInputs.cache
+E:\source\GrockTech\POS_papa\GPOS\obj\Debug\net8.0-windows7.0\GPOS.AssemblyInfo.cs
+E:\source\GrockTech\POS_papa\GPOS\obj\Debug\net8.0-windows7.0\GPOS.csproj.CoreCompileInputs.cache
+E:\source\GrockTech\POS_papa\GPOS\obj\Debug\net8.0-windows7.0\GPOS.sourcelink.json
+E:\source\GrockTech\POS_big-solo_updated\GPOS\bin\Debug\net8.0-windows7.0\GPOS.exe
+E:\source\GrockTech\POS_big-solo_updated\GPOS\bin\Debug\net8.0-windows7.0\GPOS.dll.config
+E:\source\GrockTech\POS_big-solo_updated\GPOS\bin\Debug\net8.0-windows7.0\GPOS.deps.json
+E:\source\GrockTech\POS_big-solo_updated\GPOS\bin\Debug\net8.0-windows7.0\GPOS.runtimeconfig.json
+E:\source\GrockTech\POS_big-solo_updated\GPOS\bin\Debug\net8.0-windows7.0\GPOS.dll
+E:\source\GrockTech\POS_big-solo_updated\GPOS\bin\Debug\net8.0-windows7.0\GPOS.pdb
+E:\source\GrockTech\POS_big-solo_updated\GPOS\bin\Debug\net8.0-windows7.0\BouncyCastle.Cryptography.dll
+E:\source\GrockTech\POS_big-solo_updated\GPOS\bin\Debug\net8.0-windows7.0\ClosedXML.dll
+E:\source\GrockTech\POS_big-solo_updated\GPOS\bin\Debug\net8.0-windows7.0\ClosedXML.Report.dll
+E:\source\GrockTech\POS_big-solo_updated\GPOS\bin\Debug\net8.0-windows7.0\DocumentFormat.OpenXml.dll
+E:\source\GrockTech\POS_big-solo_updated\GPOS\bin\Debug\net8.0-windows7.0\ExcelNumberFormat.dll
+E:\source\GrockTech\POS_big-solo_updated\GPOS\bin\Debug\net8.0-windows7.0\Google.Protobuf.dll
+E:\source\GrockTech\POS_big-solo_updated\GPOS\bin\Debug\net8.0-windows7.0\Irony.dll
+E:\source\GrockTech\POS_big-solo_updated\GPOS\bin\Debug\net8.0-windows7.0\itextsharp.dll
+E:\source\GrockTech\POS_big-solo_updated\GPOS\bin\Debug\net8.0-windows7.0\K4os.Compression.LZ4.dll
+E:\source\GrockTech\POS_big-solo_updated\GPOS\bin\Debug\net8.0-windows7.0\K4os.Compression.LZ4.Streams.dll
+E:\source\GrockTech\POS_big-solo_updated\GPOS\bin\Debug\net8.0-windows7.0\K4os.Hash.xxHash.dll
+E:\source\GrockTech\POS_big-solo_updated\GPOS\bin\Debug\net8.0-windows7.0\MoreLinq.dll
+E:\source\GrockTech\POS_big-solo_updated\GPOS\bin\Debug\net8.0-windows7.0\MySql.Data.dll
+E:\source\GrockTech\POS_big-solo_updated\GPOS\bin\Debug\net8.0-windows7.0\SixLabors.Fonts.dll
+E:\source\GrockTech\POS_big-solo_updated\GPOS\bin\Debug\net8.0-windows7.0\System.Data.SqlClient.dll
+E:\source\GrockTech\POS_big-solo_updated\GPOS\bin\Debug\net8.0-windows7.0\System.IO.Pipelines.dll
+E:\source\GrockTech\POS_big-solo_updated\GPOS\bin\Debug\net8.0-windows7.0\System.Linq.Dynamic.Core.dll
+E:\source\GrockTech\POS_big-solo_updated\GPOS\bin\Debug\net8.0-windows7.0\XLParser.dll
+E:\source\GrockTech\POS_big-solo_updated\GPOS\bin\Debug\net8.0-windows7.0\ZstdSharp.dll
+E:\source\GrockTech\POS_big-solo_updated\GPOS\bin\Debug\net8.0-windows7.0\runtimes\win-x64\native\comerr64.dll
+E:\source\GrockTech\POS_big-solo_updated\GPOS\bin\Debug\net8.0-windows7.0\runtimes\win-x64\native\gssapi64.dll
+E:\source\GrockTech\POS_big-solo_updated\GPOS\bin\Debug\net8.0-windows7.0\runtimes\win-x64\native\k5sprt64.dll
+E:\source\GrockTech\POS_big-solo_updated\GPOS\bin\Debug\net8.0-windows7.0\runtimes\win-x64\native\krb5_64.dll
+E:\source\GrockTech\POS_big-solo_updated\GPOS\bin\Debug\net8.0-windows7.0\runtimes\win-x64\native\krbcc64.dll
+E:\source\GrockTech\POS_big-solo_updated\GPOS\bin\Debug\net8.0-windows7.0\runtimes\win-arm64\native\sni.dll
+E:\source\GrockTech\POS_big-solo_updated\GPOS\bin\Debug\net8.0-windows7.0\runtimes\win-x64\native\sni.dll
+E:\source\GrockTech\POS_big-solo_updated\GPOS\bin\Debug\net8.0-windows7.0\runtimes\win-x86\native\sni.dll
+E:\source\GrockTech\POS_big-solo_updated\GPOS\bin\Debug\net8.0-windows7.0\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+E:\source\GrockTech\POS_big-solo_updated\GPOS\bin\Debug\net8.0-windows7.0\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+E:\source\GrockTech\POS_big-solo_updated\GPOS\obj\Debug\net8.0-windows7.0\GPOS.csproj.AssemblyReference.cache
+E:\source\GrockTech\POS_big-solo_updated\GPOS\obj\Debug\net8.0-windows7.0\Interop.Microsoft.Office.Interop.Excel.dll
+E:\source\GrockTech\POS_big-solo_updated\GPOS\obj\Debug\net8.0-windows7.0\GPOS.csproj.ResolveComReference.cache
+E:\source\GrockTech\POS_big-solo_updated\GPOS\obj\Debug\net8.0-windows7.0\GPOS._.resources
+E:\source\GrockTech\POS_big-solo_updated\GPOS\obj\Debug\net8.0-windows7.0\GPOS.AddCustomer.resources
+E:\source\GrockTech\POS_big-solo_updated\GPOS\obj\Debug\net8.0-windows7.0\GPOS.AddProducts.resources
+E:\source\GrockTech\POS_big-solo_updated\GPOS\obj\Debug\net8.0-windows7.0\GPOS.addSup.resources
+E:\source\GrockTech\POS_big-solo_updated\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Addsuppliers.resources
+E:\source\GrockTech\POS_big-solo_updated\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Billing.resources
+E:\source\GrockTech\POS_big-solo_updated\GPOS\obj\Debug\net8.0-windows7.0\GPOS.DailySales.resources
+E:\source\GrockTech\POS_big-solo_updated\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Expiring.resources
+E:\source\GrockTech\POS_big-solo_updated\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Form1.resources
+E:\source\GrockTech\POS_big-solo_updated\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Login.resources
+E:\source\GrockTech\POS_big-solo_updated\GPOS\obj\Debug\net8.0-windows7.0\GPOS.lowstock.resources
+E:\source\GrockTech\POS_big-solo_updated\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Mainmenu.resources
+E:\source\GrockTech\POS_big-solo_updated\GPOS\obj\Debug\net8.0-windows7.0\GPOS.MBox.resources
+E:\source\GrockTech\POS_big-solo_updated\GPOS\obj\Debug\net8.0-windows7.0\GPOS.MBox1.resources
+E:\source\GrockTech\POS_big-solo_updated\GPOS\obj\Debug\net8.0-windows7.0\GPOS.MonthlyBreakdown.resources
+E:\source\GrockTech\POS_big-solo_updated\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Properties.Resources.resources
+E:\source\GrockTech\POS_big-solo_updated\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Properties.SuppliersAdd.resources
+E:\source\GrockTech\POS_big-solo_updated\GPOS\obj\Debug\net8.0-windows7.0\GPOS.ReceiptPreview.resources
+E:\source\GrockTech\POS_big-solo_updated\GPOS\obj\Debug\net8.0-windows7.0\GPOS.showValue.resources
+E:\source\GrockTech\POS_big-solo_updated\GPOS\obj\Debug\net8.0-windows7.0\GPOS.TrackerNew.resources
+E:\source\GrockTech\POS_big-solo_updated\GPOS\obj\Debug\net8.0-windows7.0\GPOS.ViewBill.resources
+E:\source\GrockTech\POS_big-solo_updated\GPOS\obj\Debug\net8.0-windows7.0\GPOS.ViewCustomers.resources
+E:\source\GrockTech\POS_big-solo_updated\GPOS\obj\Debug\net8.0-windows7.0\GPOS.ViewProducts.resources
+E:\source\GrockTech\POS_big-solo_updated\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Viewsuppliers.resources
+E:\source\GrockTech\POS_big-solo_updated\GPOS\obj\Debug\net8.0-windows7.0\GPOS.csproj.GenerateResource.cache
+E:\source\GrockTech\POS_big-solo_updated\GPOS\obj\Debug\net8.0-windows7.0\GPOS.GeneratedMSBuildEditorConfig.editorconfig
+E:\source\GrockTech\POS_big-solo_updated\GPOS\obj\Debug\net8.0-windows7.0\GPOS.AssemblyInfoInputs.cache
+E:\source\GrockTech\POS_big-solo_updated\GPOS\obj\Debug\net8.0-windows7.0\GPOS.AssemblyInfo.cs
+E:\source\GrockTech\POS_big-solo_updated\GPOS\obj\Debug\net8.0-windows7.0\GPOS.csproj.CoreCompileInputs.cache
+E:\source\GrockTech\POS_big-solo_updated\GPOS\obj\Debug\net8.0-windows7.0\GPOS.csproj.Up2Date
+E:\source\GrockTech\POS_big-solo_updated\GPOS\obj\Debug\net8.0-windows7.0\GPOS.dll
+E:\source\GrockTech\POS_big-solo_updated\GPOS\obj\Debug\net8.0-windows7.0\refint\GPOS.dll
+E:\source\GrockTech\POS_big-solo_updated\GPOS\obj\Debug\net8.0-windows7.0\GPOS.pdb
+E:\source\GrockTech\POS_big-solo_updated\GPOS\obj\Debug\net8.0-windows7.0\GPOS.genruntimeconfig.cache
+E:\source\GrockTech\POS_big-solo_updated\GPOS\obj\Debug\net8.0-windows7.0\ref\GPOS.dll
+E:\source\GrockTech\QuickSensePOS\GPOS\obj\Debug\net8.0-windows7.0\GPOS.csproj.AssemblyReference.cache
+E:\source\GrockTech\QuickSensePOS\GPOS\obj\Debug\net8.0-windows7.0\GPOS._.resources
+E:\source\GrockTech\QuickSensePOS\GPOS\obj\Debug\net8.0-windows7.0\GPOS.AddCustomer.resources
+E:\source\GrockTech\QuickSensePOS\GPOS\obj\Debug\net8.0-windows7.0\GPOS.AddProducts.resources
+E:\source\GrockTech\QuickSensePOS\GPOS\obj\Debug\net8.0-windows7.0\GPOS.addSup.resources
+E:\source\GrockTech\QuickSensePOS\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Addsuppliers.resources
+E:\source\GrockTech\QuickSensePOS\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Billing.resources
+E:\source\GrockTech\QuickSensePOS\GPOS\obj\Debug\net8.0-windows7.0\GPOS.DailySales.resources
+E:\source\GrockTech\QuickSensePOS\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Expiring.resources
+E:\source\GrockTech\QuickSensePOS\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Form1.resources
+E:\source\GrockTech\QuickSensePOS\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Login.resources
+E:\source\GrockTech\QuickSensePOS\GPOS\obj\Debug\net8.0-windows7.0\GPOS.lowstock.resources
+E:\source\GrockTech\QuickSensePOS\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Mainmenu.resources
+E:\source\GrockTech\QuickSensePOS\GPOS\obj\Debug\net8.0-windows7.0\GPOS.MBox.resources
+E:\source\GrockTech\QuickSensePOS\GPOS\obj\Debug\net8.0-windows7.0\GPOS.MBox1.resources
+E:\source\GrockTech\QuickSensePOS\GPOS\obj\Debug\net8.0-windows7.0\GPOS.MonthlyBreakdown.resources
+E:\source\GrockTech\QuickSensePOS\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Properties.Resources.resources
+E:\source\GrockTech\QuickSensePOS\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Properties.SuppliersAdd.resources
+E:\source\GrockTech\QuickSensePOS\GPOS\obj\Debug\net8.0-windows7.0\GPOS.ReceiptPreview.resources
+E:\source\GrockTech\QuickSensePOS\GPOS\obj\Debug\net8.0-windows7.0\GPOS.showValue.resources
+E:\source\GrockTech\QuickSensePOS\GPOS\obj\Debug\net8.0-windows7.0\GPOS.TrackerNew.resources
+E:\source\GrockTech\QuickSensePOS\GPOS\obj\Debug\net8.0-windows7.0\GPOS.ViewBill.resources
+E:\source\GrockTech\QuickSensePOS\GPOS\obj\Debug\net8.0-windows7.0\GPOS.ViewCustomers.resources
+E:\source\GrockTech\QuickSensePOS\GPOS\obj\Debug\net8.0-windows7.0\GPOS.ViewProducts.resources
+E:\source\GrockTech\QuickSensePOS\GPOS\obj\Debug\net8.0-windows7.0\GPOS.Viewsuppliers.resources
+E:\source\GrockTech\QuickSensePOS\GPOS\obj\Debug\net8.0-windows7.0\GPOS.csproj.GenerateResource.cache
+E:\source\GrockTech\QuickSensePOS\GPOS\obj\Debug\net8.0-windows7.0\GPOS.GeneratedMSBuildEditorConfig.editorconfig
+E:\source\GrockTech\QuickSensePOS\GPOS\obj\Debug\net8.0-windows7.0\GPOS.AssemblyInfoInputs.cache
+E:\source\GrockTech\QuickSensePOS\GPOS\obj\Debug\net8.0-windows7.0\GPOS.AssemblyInfo.cs
+E:\source\GrockTech\QuickSensePOS\GPOS\obj\Debug\net8.0-windows7.0\GPOS.csproj.CoreCompileInputs.cache
+E:\source\GrockTech\QuickSensePOS\GPOS\bin\Debug\net8.0-windows7.0\GPOS.exe
+E:\source\GrockTech\QuickSensePOS\GPOS\bin\Debug\net8.0-windows7.0\GPOS.dll.config
+E:\source\GrockTech\QuickSensePOS\GPOS\bin\Debug\net8.0-windows7.0\GPOS.deps.json
+E:\source\GrockTech\QuickSensePOS\GPOS\bin\Debug\net8.0-windows7.0\GPOS.runtimeconfig.json
+E:\source\GrockTech\QuickSensePOS\GPOS\bin\Debug\net8.0-windows7.0\GPOS.dll
+E:\source\GrockTech\QuickSensePOS\GPOS\bin\Debug\net8.0-windows7.0\GPOS.pdb
+E:\source\GrockTech\QuickSensePOS\GPOS\bin\Debug\net8.0-windows7.0\BouncyCastle.Cryptography.dll
+E:\source\GrockTech\QuickSensePOS\GPOS\bin\Debug\net8.0-windows7.0\Google.Protobuf.dll
+E:\source\GrockTech\QuickSensePOS\GPOS\bin\Debug\net8.0-windows7.0\K4os.Compression.LZ4.dll
+E:\source\GrockTech\QuickSensePOS\GPOS\bin\Debug\net8.0-windows7.0\K4os.Compression.LZ4.Streams.dll
+E:\source\GrockTech\QuickSensePOS\GPOS\bin\Debug\net8.0-windows7.0\K4os.Hash.xxHash.dll
+E:\source\GrockTech\QuickSensePOS\GPOS\bin\Debug\net8.0-windows7.0\MySql.Data.dll
+E:\source\GrockTech\QuickSensePOS\GPOS\bin\Debug\net8.0-windows7.0\System.IO.Pipelines.dll
+E:\source\GrockTech\QuickSensePOS\GPOS\bin\Debug\net8.0-windows7.0\ZstdSharp.dll
+E:\source\GrockTech\QuickSensePOS\GPOS\bin\Debug\net8.0-windows7.0\runtimes\win-x64\native\comerr64.dll
+E:\source\GrockTech\QuickSensePOS\GPOS\bin\Debug\net8.0-windows7.0\runtimes\win-x64\native\gssapi64.dll
+E:\source\GrockTech\QuickSensePOS\GPOS\bin\Debug\net8.0-windows7.0\runtimes\win-x64\native\k5sprt64.dll
+E:\source\GrockTech\QuickSensePOS\GPOS\bin\Debug\net8.0-windows7.0\runtimes\win-x64\native\krb5_64.dll
+E:\source\GrockTech\QuickSensePOS\GPOS\bin\Debug\net8.0-windows7.0\runtimes\win-x64\native\krbcc64.dll
+E:\source\GrockTech\QuickSensePOS\GPOS\obj\Debug\net8.0-windows7.0\GPOS.csproj.Up2Date
+E:\source\GrockTech\QuickSensePOS\GPOS\obj\Debug\net8.0-windows7.0\GPOS.dll
+E:\source\GrockTech\QuickSensePOS\GPOS\obj\Debug\net8.0-windows7.0\refint\GPOS.dll
+E:\source\GrockTech\QuickSensePOS\GPOS\obj\Debug\net8.0-windows7.0\GPOS.pdb
+E:\source\GrockTech\QuickSensePOS\GPOS\obj\Debug\net8.0-windows7.0\GPOS.genruntimeconfig.cache
+E:\source\GrockTech\QuickSensePOS\GPOS\obj\Debug\net8.0-windows7.0\ref\GPOS.dll
